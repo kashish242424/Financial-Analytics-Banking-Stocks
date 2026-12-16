@@ -1,0 +1,72 @@
+{
+  "DLM_Banking_Stocks_Results.xlsx": [
+    "Daily_Return_Data",
+    "Jammu and Kashmir Bank_Coefficients",
+    "State Bank of India_Coefficients",
+    "Karnataka Bank_Coefficients",
+    "Jammu and Kashmir Bank_Lag_Selection",
+    "State Bank of India_Lag_Selection",
+    "Karnataka Bank_Lag_Selection",
+    "Joint_Lag_Tests",
+    "Out_of_Sample",
+    "Diagnostics",
+    "Cumulative_Effects"
+  ],
+  "Random_Forest_Banking_Results.xlsx": [
+    "Model_Data",
+    "Feature_Importance",
+    "Thresholds",
+    "Grid_Search",
+    "Test_Predictions",
+    "Metrics"
+  ],
+  "Six_Bank_Portfolio_Optimisation_Results.xlsx": [
+    "Price_Coverage",
+    "Return_Statistics",
+    "Correlation",
+    "Downside_Risk",
+    "Random_Portfolios",
+    "Optimised_Weights",
+    "Portfolio_Comparison",
+    "Efficient_Frontier",
+    "Frontier_Weights",
+    "Portfolio_Metrics"
+  ],
+  "Annual_Bank_Financial_Data.xlsx": [
+    "Sheet1"
+  ],
+  "Six_Bank_Algorithmic_Trading_Results.xlsx": [
+    "Data_Coverage",
+    "Performance_Summary",
+    "Signal_Counts",
+    "Bank_1_Backtest",
+    "Bank_1_Signals",
+    "Bank_2_Backtest",
+    "Bank_2_Signals",
+    "Bank_3_Backtest",
+    "Bank_3_Signals",
+    "Bank_4_Backtest",
+    "Bank_4_Signals",
+    "Bank_5_Backtest",
+    "Bank_5_Signals",
+    "Bank_6_Backtest",
+    "Bank_6_Signals"
+  ],
+  "Logistic_Regression_Banking_Results.xlsx": [
+    "Model_Data",
+    "Coefficients",
+    "Thresholds",
+    "Test_Predictions",
+    "Metrics"
+  ],
+  "Decision_Tree_Banking_Results.xlsx": [
+    "Model_Data",
+    "Feature_Importance",
+    "Tree_Node_Diagnostics",
+    "ChiSquare_Screen",
+    "Thresholds",
+    "Grid_Search",
+    "Test_Predictions",
+    "Metrics"
+  ]
+}
